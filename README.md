@@ -27,19 +27,19 @@ I contribute to open-source projects across developer infrastructure, cloud-nati
   </tr>
 </table>
 
-### Languages and toolchains
+### Major projects
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | Description |
 | :-: | :------ | :---------- |
 | ![Go](https://img.shields.io/badge/--0969DA?logo=go\&logoColor=white) | **[Go](https://go-review.googlesource.com/q/is:merged+Harald+Nordgren)** | Programming language |
-| ![Ruby](https://img.shields.io/badge/--0969DA?logo=ruby\&logoColor=white) | **[Ruby](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:ruby)** · **[Sorbet](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:sorbet)** | Programming language and type checker |
+| ![Heroku](https://img.shields.io/badge/--0969DA?logo=javascript\&logoColor=white) | **[Heroku](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:heroku)** | Cloud platform CLI |
+| ![Testify](https://img.shields.io/badge/--0969DA?logo=go\&logoColor=white) | **[Testify](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:stretchr/testify)** | Testing toolkit |
 
 ### Cloud and backend
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | Description |
 | :-: | :------ | :---------- |
 | ![Kubernetes](https://img.shields.io/badge/--8250DF?logo=kubernetes\&logoColor=white) | **[Kubernetes](https://github.com/pulls/search?q=involves%3AHaraldNordgren+is%3Amerged+%28user%3Akubernetes+OR+user%3Akubernetes-sigs+%29+sort%3Aupdated-desc)** · **[K9s](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:derailed/k9s)** | Cloud-native orchestration and tooling |
-| ![Heroku](https://img.shields.io/badge/--8250DF?logo=javascript\&logoColor=white) | **[Heroku](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:heroku)** | Cloud platform CLI |
 | ![Elastic](https://img.shields.io/badge/--8250DF?logo=elasticsearch\&logoColor=white) | **[Elasticsearch](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:elastic)** · **[Cassandra](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:apache/cassandra-python-driver)** · **[Migrate](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:golang-migrate)** | Database clients and migrations |
 | ![Genqlient](https://img.shields.io/badge/--8250DF?logo=graphql\&logoColor=white) | **[Genqlient](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:Khan/genqlient)** · **[Gqlgen](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:99designs/gqlgen)** · **[OpenAI](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:sashabaranov/go-openai)** | GraphQL and AI API libraries |
 | ![Sentry](https://img.shields.io/badge/--8250DF?logo=sentry\&logoColor=white) | **[Sentry](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:getsentry)** · **[Amplitude](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:amplitude)** | Error monitoring and analytics SDKs |
@@ -56,8 +56,8 @@ I contribute to open-source projects across developer infrastructure, cloud-nati
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | Description |
 | :-: | :------ | :---------- |
-| ![Testify](https://img.shields.io/badge/--57606A?logo=go\&logoColor=white) | **[Testify](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:stretchr/testify)** · **[Moq](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:matryer/moq)** | Testing toolkit and mock generation |
 | ![GitGitGadget](https://img.shields.io/badge/--57606A?logo=git\&logoColor=white) | **[GitGitGadget](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:gitgitgadget)** | Git contribution automation |
+| ![Ruby](https://img.shields.io/badge/--57606A?logo=ruby\&logoColor=white) | **[Ruby](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:ruby)** · **[Sorbet](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:sorbet)** | Programming language and type checker |
 | ![Meson](https://img.shields.io/badge/--57606A?logo=python\&logoColor=white) | **[Meson](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:mesonbuild)** | Build system |
 | ![Oh My Zsh](https://img.shields.io/badge/--57606A?logo=zsh\&logoColor=white) | **[Oh My Zsh](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:ohmyzsh)** · **[Hub](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:mislav/hub)** · **[Gvm](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:moovweb/gvm)** | Shell and command-line tools |
 
