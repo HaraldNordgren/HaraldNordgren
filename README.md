@@ -34,6 +34,16 @@ I contribute to open-source projects across developer infrastructure, cloud-nati
 | ![Go](https://img.shields.io/badge/--0969DA?logo=go\&logoColor=white) | **[Go](https://go-review.googlesource.com/q/is:merged+Harald+Nordgren)** | Programming language |
 | ![Ruby](https://img.shields.io/badge/--0969DA?logo=ruby\&logoColor=white) | **[Ruby](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:ruby)** · **[Sorbet](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:sorbet)** | Programming language and type checker |
 
+### Cloud and backend
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | Description |
+| :-: | :------ | :---------- |
+| ![Kubernetes](https://img.shields.io/badge/--8250DF?logo=kubernetes\&logoColor=white) | **[Kubernetes](https://github.com/pulls/search?q=involves%3AHaraldNordgren+is%3Amerged+%28user%3Akubernetes+OR+user%3Akubernetes-sigs+%29+sort%3Aupdated-desc)** · **[K9s](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:derailed/k9s)** | Cloud-native orchestration and tooling |
+| ![Heroku](https://img.shields.io/badge/--8250DF?logo=javascript\&logoColor=white) | **[Heroku](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:heroku)** | Cloud platform CLI |
+| ![Elastic](https://img.shields.io/badge/--8250DF?logo=elasticsearch\&logoColor=white) | **[Elasticsearch](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:elastic)** | Search engine client |
+| ![Genqlient](https://img.shields.io/badge/--8250DF?logo=graphql\&logoColor=white) | **[Genqlient](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:Khan/genqlient)** · **[Gqlgen](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:99designs/gqlgen)** | GraphQL client and server |
+| ![Sentry](https://img.shields.io/badge/--8250DF?logo=sentry\&logoColor=white) | **[Sentry](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:getsentry)** · **[Amplitude](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:amplitude)** | Error monitoring and analytics SDKs |
+
 ### Client apps
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | Description |
@@ -41,46 +51,14 @@ I contribute to open-source projects across developer infrastructure, cloud-nati
 | ![Qt](https://img.shields.io/badge/--1B7C83?logo=qt\&logoColor=white) | **[Qt](https://code.qt.io/cgit/qt/qtbase.git/log/?qt=author&q=HaraldNordgren&showmsg=1)** · **[QBittorrent](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:qbittorrent)** · **[VLC](https://code.videolan.org/videolan/vlc/-/merge_requests/?state=merged&author_username=HaraldNordgren)** | Qt framework and desktop applications |
 | ![Jellyfin](https://img.shields.io/badge/--1B7C83?logo=jellyfin\&logoColor=white) | **[Jellyfin](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:jellyfin)** | Media server and Android TV client |
 | ![Mole](https://img.shields.io/badge/--1B7C83?logo=apple\&logoColor=white) | **[Mole](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:tw93/Mole)** | Cleanup and optimization tool for macOS |
-| ![Google Calendar](https://img.shields.io/badge/--1B7C83?logo=google\&logoColor=white) | **[Google Calendar](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:chimbori/google-calendar-crx)** · **[Last.fm](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:web-scrobbler)** | Browser extensions |
-
-### Cloud and observability
-
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | Description |
-| :-: | :------ | :---------- |
-| ![Kubernetes](https://img.shields.io/badge/--8250DF?logo=kubernetes\&logoColor=white) | **[Kubernetes](https://github.com/pulls/search?q=involves%3AHaraldNordgren+is%3Amerged+%28user%3Akubernetes+OR+user%3Akubernetes-sigs+%29+sort%3Aupdated-desc)** · **[K9s](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:derailed/k9s)** | Cloud-native orchestration and tooling |
-| ![Heroku](https://img.shields.io/badge/--8250DF?logo=javascript\&logoColor=white) | **[Heroku](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:heroku)** | Cloud platform CLI |
-| ![Sentry](https://img.shields.io/badge/--8250DF?logo=sentry\&logoColor=white) | **[Sentry](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:getsentry)** · **[Amplitude](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:amplitude)** | Error monitoring and analytics SDKs |
-
-### Testing
-
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | Description |
-| :-: | :------ | :---------- |
-| ![Testify](https://img.shields.io/badge/--1F883D?logo=go\&logoColor=white) | **[Testify](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:stretchr/testify)** · **[Moq](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:matryer/moq)** | Testing toolkit and mock generation |
-
-### APIs
-
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | Description |
-| :-: | :------ | :---------- |
-| ![Genqlient](https://img.shields.io/badge/--BF3989?logo=graphql\&logoColor=white) | **[Genqlient](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:Khan/genqlient)** · **[Gqlgen](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:99designs/gqlgen)** | GraphQL client and server |
-| ![OpenAI](https://img.shields.io/badge/--BF3989?logo=go\&logoColor=white) | **[OpenAI](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:sashabaranov/go-openai)** | AI API client |
-
-### Databases
-
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | Description |
-| :-: | :------ | :---------- |
-| ![Elastic](https://img.shields.io/badge/--BC4C00?logo=elasticsearch\&logoColor=white) | **[Elasticsearch](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:elastic)** | Search engine client |
-| ![Cassandra](https://img.shields.io/badge/--BC4C00?logo=apache-cassandra\&logoColor=white) | **[Cassandra](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:apache/cassandra-python-driver)** | Distributed database driver |
-| ![Migrate](https://img.shields.io/badge/--BC4C00?logo=go\&logoColor=white) | **[Migrate](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:golang-migrate)** | Database migrations |
 
 ### Developer workflow
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | Description |
 | :-: | :------ | :---------- |
+| ![Testify](https://img.shields.io/badge/--57606A?logo=go\&logoColor=white) | **[Testify](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:stretchr/testify)** · **[Moq](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:matryer/moq)** | Testing toolkit and mock generation |
 | ![GitGitGadget](https://img.shields.io/badge/--57606A?logo=git\&logoColor=white) | **[GitGitGadget](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:gitgitgadget)** | Git contribution automation |
 | ![Meson](https://img.shields.io/badge/--57606A?logo=python\&logoColor=white) | **[Meson](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:mesonbuild)** | Build system |
-| ![Oh My Zsh](https://img.shields.io/badge/--57606A?logo=zsh\&logoColor=white) | **[Oh My Zsh](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:ohmyzsh)** | Shell productivity framework |
-| ![GitHub](https://img.shields.io/badge/--57606A?logo=github\&logoColor=white) | **[GitHub](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:github)** · **[Hub](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:mislav/hub)** | Docs and Git CLI wrapper |
-| ![Gvm](https://img.shields.io/badge/--57606A?logo=gnu-bash\&logoColor=white) | **[Gvm](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:moovweb/gvm)** | Go version manager |
 
 ### More
 
