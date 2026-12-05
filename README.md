@@ -48,18 +48,18 @@ I contribute to open-source projects across developer infrastructure, cloud-nati
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | Description |
 | :-: | :------ | :---------- |
-| ![Qt](https://img.shields.io/badge/--1B7C83?logo=qt\&logoColor=white) | **[Qt](https://code.qt.io/cgit/qt/qtbase.git/log/?qt=author&q=HaraldNordgren&showmsg=1)** · **[QBittorrent](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:qbittorrent)** · **[VLC](https://code.videolan.org/videolan/vlc/-/merge_requests/?state=merged&author_username=HaraldNordgren)** | Qt framework and desktop applications |
-| ![Jellyfin](https://img.shields.io/badge/--1B7C83?logo=jellyfin\&logoColor=white) | **[Jellyfin](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:jellyfin)** | Media server and Android TV client |
-| ![Mole](https://img.shields.io/badge/--1B7C83?logo=apple\&logoColor=white) | **[Mole](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:tw93/Mole)** | Cleanup and optimization tool for macOS |
+| ![Qt](https://img.shields.io/badge/--BF3989?logo=qt\&logoColor=white) | **[Qt](https://code.qt.io/cgit/qt/qtbase.git/log/?qt=author&q=HaraldNordgren&showmsg=1)** · **[QBittorrent](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:qbittorrent)** · **[VLC](https://code.videolan.org/videolan/vlc/-/merge_requests/?state=merged&author_username=HaraldNordgren)** | Qt framework and desktop applications |
+| ![Jellyfin](https://img.shields.io/badge/--BF3989?logo=jellyfin\&logoColor=white) | **[Jellyfin](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:jellyfin)** | Media server and Android TV client |
+| ![Mole](https://img.shields.io/badge/--BF3989?logo=apple\&logoColor=white) | **[Mole](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:tw93/Mole)** | Cleanup and optimization tool for macOS |
 
 ### Developer workflow
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | Description |
 | :-: | :------ | :---------- |
-| ![GitGitGadget](https://img.shields.io/badge/--57606A?logo=git\&logoColor=white) | **[GitGitGadget](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:gitgitgadget)** | Git contribution automation |
-| ![Ruby](https://img.shields.io/badge/--57606A?logo=ruby\&logoColor=white) | **[Ruby](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:ruby)** · **[Sorbet](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:sorbet)** | Programming language and type checker |
-| ![Meson](https://img.shields.io/badge/--57606A?logo=python\&logoColor=white) | **[Meson](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:mesonbuild)** | Build system |
-| ![Oh My Zsh](https://img.shields.io/badge/--57606A?logo=zsh\&logoColor=white) | **[Oh My Zsh](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:ohmyzsh)** · **[Hub](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:mislav/hub)** · **[Gvm](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:moovweb/gvm)** | Shell and command-line tools |
+| ![GitGitGadget](https://img.shields.io/badge/--BC4C00?logo=git\&logoColor=white) | **[GitGitGadget](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:gitgitgadget)** | Git contribution automation |
+| ![Ruby](https://img.shields.io/badge/--BC4C00?logo=ruby\&logoColor=white) | **[Ruby](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:ruby)** · **[Sorbet](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:sorbet)** | Programming language and type checker |
+| ![Meson](https://img.shields.io/badge/--BC4C00?logo=python\&logoColor=white) | **[Meson](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:mesonbuild)** | Build system |
+| ![Oh My Zsh](https://img.shields.io/badge/--BC4C00?logo=zsh\&logoColor=white) | **[Oh My Zsh](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+user:ohmyzsh)** · **[Hub](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:mislav/hub)** · **[Gvm](https://github.com/pulls?q=involves:HaraldNordgren+is:merged+repo:moovweb/gvm)** | Shell and command-line tools |
 
 ### More
 
