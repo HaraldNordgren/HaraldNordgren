@@ -22,7 +22,7 @@ I contribute to open-source projects across developer infrastructure, cloud-nati
     <td align="center" valign="top" width="400">
       <a href="https://git.kernel.org/pub/scm/git/git.git/log/?qt=grep&q=Harald+Nordgren"><img src="https://img.shields.io/badge/--F05032?logo=git&logoColor=white" width="60" alt="Git"></a><br>
       <b><a href="https://git.kernel.org/pub/scm/git/git.git/log/?qt=grep&q=Harald+Nordgren">Git</a></b><br>
-      <sub>All-time top 200 contributor</sub>
+      <sub>All-time top 100 contributor</sub>
     </td>
   </tr>
 </table>
